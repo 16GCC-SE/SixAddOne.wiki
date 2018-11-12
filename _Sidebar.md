@@ -8,3 +8,4 @@
 * [赵铭杰](https://www.github.com/pakhochiu)
 
 ### wiki页面
+* [Home](https://github.com/16GCC-SE/SixAddOne/wiki)
