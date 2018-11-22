@@ -1,5 +1,5 @@
 ### 团队主要成员
-* [沈淑](https://www.github.com/sanshuishu/OurProject)
+* [沈淑](https://www.github.com/sanshuishu)
 * [黄泳棋](https://www.github.com/lawnlawn)
 * [冯斌](https://www.github.com/BinGuo666)
 * [林海宏](https://www.github.com/linSeek)
